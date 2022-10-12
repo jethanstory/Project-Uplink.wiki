@@ -1,0 +1,1 @@
+# Master plan for gameplay structure and progression
